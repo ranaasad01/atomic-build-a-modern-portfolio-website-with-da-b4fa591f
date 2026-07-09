@@ -393,7 +393,10 @@ export default function HomePage() {
                     document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" });
                   }}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#00d4ff] to-[#7b2ff7] text-white font-semibold text-sm hover:shadow-[0_0_32px_rgba(0,212,255,0.4)] transition-all duration-300 hover:scale-105"
-                  data-atomic-id="akmdmrn">
+                  data-atomic-id="akmdmrn"
+                  style={{
+                    backgroundColor: "#f97316"
+                  }}>
                   View Projects
                   <ArrowRight size={16} />
                 </a>
