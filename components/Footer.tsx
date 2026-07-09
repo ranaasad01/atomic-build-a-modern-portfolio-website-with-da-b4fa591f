@@ -4,30 +4,28 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { Code2 as Github, Briefcase as Linkedin, Mail, Heart } from 'lucide-react';
-import { navLinks, brandName, brandTagline, brandEmail, brandGithub, brandLinkedin } from "@/lib/data";
+import { navLinks, brandName, brandEmail, brandGithub, brandLinkedin } from "@/lib/data";
 import { fadeInUp, staggerContainer } from "@/lib/motion";
-import { useTranslations } from "next-intl";
 
 export default function Footer() {
-  const t = useTranslations();
   const pathname = usePathname();
-
-  const handleAnchorClick = (
-    e: React.MouseEvent<HTMLAnchorElement>,
-    href: string
-  ) => {
-    if (pathname === "/" && href.startsWith("#")) {
-      e.preventDefault();
-      const el = document.querySelector(href);
-      if (el) el.scrollIntoView({ behavior: "smooth" });
-    }
-  };
 
   const getLinkHref = (href: string) => {
     if (href.startsWith("#")) {
       return pathname === "/" ? href : `/${href}`;
     }
     return href;
+  };
+
+  const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    if (href.startsWith("#") && pathname === "/") {
+      e.preventDefault();
+      const el = document.querySelector(href);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
   };
 
   const socials = [
@@ -74,7 +72,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={getLinkHref(link.href)}
-                    onClick={(e) => handleAnchorClick(e, link.href)}
+                    onClick={(e) => handleLinkClick(e, link.href)}
                     className="text-sm text-white/50 hover:text-[#00d4ff] transition-colors duration-200"
                   >
                     {link.label}
@@ -94,16 +92,16 @@ export default function Footer() {
                 <a
                   key={label}
                   href={href}
-                  target={href.startsWith("http") ? "_blank" : undefined}
-                  rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={label}
-                  className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-white/50 hover:text-[#00d4ff] hover:border-[#00d4ff]/30 hover:bg-[#00d4ff]/5 transition-all duration-200"
+                  className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-white/50 hover:text-[#00d4ff] hover:border-[#00d4ff]/40 hover:bg-[#00d4ff]/10 transition-all duration-200"
                 >
                   <Icon size={16} />
                 </a>
               ))}
             </div>
-            <p className="text-sm text-white/40">
+            <p className="text-white/30 text-xs">
               {brandEmail}
             </p>
           </motion.div>
@@ -117,10 +115,10 @@ export default function Footer() {
           viewport={{ once: true }}
           className="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3"
         >
-          <p className="text-xs text-white/25">
-            &copy; 2024 {brandName}. All rights reserved.
+          <p className="text-white/25 text-xs">
+            &copy; 2025 {brandName}. All rights reserved.
           </p>
-          <p className="text-xs text-white/25 flex items-center gap-1">
+          <p className="text-white/25 text-xs flex items-center gap-1">
             Built with <Heart size={10} className="text-[#7b2ff7]" /> using Next.js &amp; Framer Motion
           </p>
         </motion.div>

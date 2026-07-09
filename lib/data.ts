@@ -7,15 +7,18 @@ export const navLinks: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
-  { label: "Projects", href: "#projects" },
+  { label: "Projects", href: "/projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Achievements", href: "#achievements" },
-  { label: "Contact", href: "#contact" },
+  { label: "Achievements", href: "/achievements" },
+  { label: "Blog", href: "/blog" },
+  { label: "Resume", href: "/resume" },
+  { label: "Contact", href: "/contact" },
+  { label: "Uses", href: "/uses" },
 ];
 
 export const primaryCTA = {
   label: "View Projects",
-  href: "#projects",
+  href: "/projects",
 };
 
 export const brandName = "Muhammad Asad Ishfaq";
