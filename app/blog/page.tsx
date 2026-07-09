@@ -75,7 +75,7 @@ const tagColors: Record<string, string> = {
   LLMs: "bg-[#00d4ff]/10 text-[#00d4ff] border-[#00d4ff]/20",
   NLP: "bg-[#7b2ff7]/10 text-[#7b2ff7] border-[#7b2ff7]/20",
   "Computer Vision": "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
-  MLOps: "bg-orange-500/10 text-orange-400 border-orange-500/20",
+  MLOps: "bg-rose-500/10 text-rose-400 border-rose-500/20",
   Tutorials: "bg-pink-500/10 text-pink-400 border-pink-500/20",
   Research: "bg-yellow-500/10 text-yellow-400 border-yellow-500/20",
 };

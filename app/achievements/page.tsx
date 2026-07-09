@@ -124,18 +124,18 @@ const colorMap: Record<
     iconBg: "from-green-500 to-green-700",
   },
   orange: {
-    border: "border-orange-400/40",
-    bg: "bg-orange-400/10",
-    text: "text-orange-400",
+    border: "border-rose-400/40",
+    bg: "bg-rose-400/10",
+    text: "text-rose-400",
     glow: "shadow-[0_0_24px_rgba(251,146,60,0.15)]",
-    iconBg: "from-orange-500 to-orange-700",
+    iconBg: "from-rose-500 to-rose-700",
   },
 };
 
 const categoryColorMap: Record<string, string> = {
   Hackathon: "bg-[#00d4ff]/10 text-[#00d4ff] border border-[#00d4ff]/20",
   "Competitive Programming": "bg-rose-400/10 text-rose-400 border border-rose-400/20",
-  Leadership: "bg-orange-400/10 text-orange-400 border border-orange-400/20",
+  Leadership: "bg-rose-400/10 text-rose-400 border border-rose-400/20",
 };
 
 // ─── Icon Resolver ───────────────────────────────────────────────────────────
@@ -195,8 +195,8 @@ const stats = [
     value: "Lead",
     title: "ACM Lead",
     label: "Data Science Chapter IUB",
-    color: "text-orange-400",
-    bg: "bg-orange-400/10",
+    color: "text-rose-400",
+    bg: "bg-rose-400/10",
   },
 ];
 
