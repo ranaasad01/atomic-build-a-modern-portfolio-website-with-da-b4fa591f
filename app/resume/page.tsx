@@ -174,7 +174,7 @@ export default function ResumePage() {
               <h2 className="font-space-grotesk text-3xl sm:text-4xl font-bold text-white print:text-black mb-1">
                 {brandName}
               </h2>
-              <p className="text-[#00d4ff] font-medium text-lg mb-4 print:text-blue-600">
+              <p className="text-[#00d4ff] font-medium text-lg mb-4 print:text-rose-600">
                 AI/ML Engineer
               </p>
               <div className="flex flex-wrap gap-4 text-sm text-white/60 print:text-gray-600">
@@ -228,7 +228,7 @@ export default function ResumePage() {
                     <p className="text-white/70 print:text-gray-600 text-sm">{education.institution} — {education.location}</p>
                   </div>
                   <div className="text-right shrink-0">
-                    <p className="text-[#00d4ff] text-sm font-medium print:text-blue-600">{education.period}</p>
+                    <p className="text-[#00d4ff] text-sm font-medium print:text-rose-600">{education.period}</p>
                     <p className="text-white/60 print:text-gray-500 text-sm">CGPA: {education.cgpa}</p>
                   </div>
                 </div>
@@ -238,7 +238,7 @@ export default function ResumePage() {
                     {education.coursework.map((course) => (
                       <span
                         key={course}
-                        className="px-2 py-0.5 rounded text-xs border border-[#00d4ff]/30 text-[#00d4ff]/80 bg-[#00d4ff]/5 print:border-blue-300 print:text-blue-700"
+                        className="px-2 py-0.5 rounded text-xs border border-[#00d4ff]/30 text-[#00d4ff]/80 bg-[#00d4ff]/5 print:border-rose-300 print:text-rose-700"
                       >
                         {course}
                       </span>
@@ -261,12 +261,12 @@ export default function ResumePage() {
                         <p className="font-semibold text-white print:text-black">{exp.title}</p>
                         <p className="text-white/70 print:text-gray-600 text-sm">{exp.company} — {exp.location}</p>
                       </div>
-                      <p className="text-[#00d4ff] text-sm font-medium shrink-0 print:text-blue-600">{exp.period}</p>
+                      <p className="text-[#00d4ff] text-sm font-medium shrink-0 print:text-rose-600">{exp.period}</p>
                     </div>
                     <ul className="space-y-1.5 mt-2">
                       {exp.bullets.map((bullet, i) => (
                         <li key={i} className="flex items-start gap-2 text-sm text-white/70 print:text-gray-600">
-                          <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00d4ff] shrink-0 print:bg-blue-500" />
+                          <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00d4ff] shrink-0 print:bg-rose-500" />
                           {bullet}
                         </li>
                       ))}
@@ -316,7 +316,7 @@ export default function ResumePage() {
                       {group.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="px-2 py-0.5 rounded text-xs border border-[#00d4ff]/30 text-[#00d4ff]/80 bg-[#00d4ff]/5 print:border-blue-300 print:text-blue-700"
+                          className="px-2 py-0.5 rounded text-xs border border-[#00d4ff]/30 text-[#00d4ff]/80 bg-[#00d4ff]/5 print:border-rose-300 print:text-rose-700"
                         >
                           {skill}
                         </span>
@@ -335,7 +335,7 @@ export default function ResumePage() {
               <ul className="space-y-2 pl-3">
                 {achievements.map((achievement) => (
                   <li key={achievement} className="flex items-start gap-2 text-sm text-white/70 print:text-gray-600">
-                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00d4ff] shrink-0 print:bg-blue-500" />
+                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00d4ff] shrink-0 print:bg-rose-500" />
                     {achievement}
                   </li>
                 ))}

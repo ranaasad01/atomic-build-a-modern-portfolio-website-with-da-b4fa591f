@@ -110,11 +110,11 @@ const colorMap: Record<
     iconBg: "from-[#7b2ff7] to-[#5b1fd7]",
   },
   blue: {
-    border: "border-blue-400/40",
-    bg: "bg-blue-400/10",
-    text: "text-blue-400",
+    border: "border-rose-400/40",
+    bg: "bg-rose-400/10",
+    text: "text-rose-400",
     glow: "shadow-[0_0_24px_rgba(96,165,250,0.15)]",
-    iconBg: "from-blue-500 to-blue-700",
+    iconBg: "from-rose-500 to-rose-700",
   },
   green: {
     border: "border-green-400/40",
@@ -134,7 +134,7 @@ const colorMap: Record<
 
 const categoryColorMap: Record<string, string> = {
   Hackathon: "bg-[#00d4ff]/10 text-[#00d4ff] border border-[#00d4ff]/20",
-  "Competitive Programming": "bg-blue-400/10 text-blue-400 border border-blue-400/20",
+  "Competitive Programming": "bg-rose-400/10 text-rose-400 border border-rose-400/20",
   Leadership: "bg-orange-400/10 text-orange-400 border border-orange-400/20",
 };
 
@@ -177,8 +177,8 @@ const stats = [
     value: "#102",
     title: "Top 102 Global",
     label: "UC Berkeley CALICO",
-    color: "text-blue-400",
-    bg: "bg-blue-400/10",
+    color: "text-rose-400",
+    bg: "bg-rose-400/10",
   },
   {
     id: "mit",
